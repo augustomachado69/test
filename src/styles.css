@@ -1,0 +1,15 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import 'tailwindcss';
+
+.font-raleway {
+  font-family:
+    'Raleway',
+    sans-serif;
+}
+
+.font-serif-custom {
+  font-family:
+    'Hedvig Letters Serif',
+    serif;
+}

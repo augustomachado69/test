@@ -1,0 +1,178 @@
+<nav
+  class="absolute top-0 left-0 w-full z-50"
+>
+  <div
+    class="flex items-center justify-between px-4 py-5 md:justify-center"
+  >
+    <div
+      class="text-white font-bold tracking-widest md:hidden"
+    ></div>
+
+    <button
+      class="cursor-pointer md:hidden text-white text-2xl transition-transform duration-300"
+      (click)="
+        menuOpen =
+          !menuOpen
+      "
+    >
+      @if (
+        !menuOpen
+      ) {
+        <span
+          >☰</span
+        >
+      } @else {
+        <span
+          >✕</span
+        >
+      }
+    </button>
+
+    <div
+      class="hidden md:flex gap-8 text-sm tracking-wider font-medium"
+    >
+      <a
+        routerLink="/home"
+        fragment="inicio"
+        class="text-white hover:text-[#FFB032] font-serif transition"
+      >
+        INÍCIO
+      </a>
+
+      <a
+        routerLink="/home"
+        fragment="comite"
+        class="text-white hover:text-[#FFB032] font-serif transition"
+      >
+        COMITÉ
+      </a>
+
+      <a
+        routerLink="/home"
+        fragment="evento"
+        class="text-white hover:text-[#FFB032] font-serif transition"
+      >
+        EVENTO
+        MISS
+      </a>
+
+      <a
+        routerLink="/home"
+        fragment="candidatas"
+        class="text-white hover:text-[#FFB032] font-serif transition"
+      >
+        CANDIDATAS
+      </a>
+
+      <a
+        routerLink="/home"
+        fragment="noticias"
+        class="text-white hover:text-[#FFB032] font-serif transition"
+      >
+        NOTÍCIAS
+      </a>
+
+      <a
+        routerLink="/home"
+        fragment="galeria"
+        class="text-white hover:text-[#FFB032] font-serif transition"
+      >
+        GALERIA
+      </a>
+
+      <a
+        routerLink="/home"
+        fragment="contacto"
+        class="text-white hover:text-[#FFB032] font-serif transition"
+      >
+        CONTACTO
+      </a>
+    </div>
+  </div>
+
+  @if (
+    menuOpen
+  ) {
+    <div
+      class="md:hidden h-screen bg-[#031A2D]/95 text-white flex flex-col px-6 py-5 space-y-3 shadow-lg"
+    >
+      <a
+        (click)="
+          menuOpen = false
+        "
+        routerLink="/home"
+        fragment="inicio"
+        class="py-2 px-3 rounded-md hover:bg-white/10 hover:text-[#FFB032] font-serif transition"
+      >
+        INÍCIO
+      </a>
+
+      <a
+        (click)="
+          menuOpen = false
+        "
+        routerLink="/home"
+        fragment="comite"
+        class="py-2 px-3 rounded-md hover:bg-white/10 hover:text-[#FFB032] font-serif transition"
+      >
+        COMITÉ
+      </a>
+
+      <a
+        (click)="
+          menuOpen = false
+        "
+        routerLink="/home"
+        fragment="evento"
+        class="py-2 px-3 rounded-md hover:bg-white/10 hover:text-[#FFB032] font-serif transition"
+      >
+        EVENTO
+        MISS
+      </a>
+
+      <a
+        (click)="
+          menuOpen = false
+        "
+        routerLink="/home"
+        fragment="candidatas"
+        class="py-2 px-3 rounded-md hover:bg-white/10 hover:text-[#FFB032] font-serif transition"
+      >
+        CANDIDATAS
+      </a>
+
+      <a
+        (click)="
+          menuOpen = false
+        "
+        routerLink="/home"
+        fragment="noticias"
+        class="py-2 px-3 rounded-md hover:bg-white/10 hover:text-[#FFB032] font-serif transition"
+      >
+        NOTÍCIAS
+      </a>
+
+      <a
+        (click)="
+          menuOpen = false
+        "
+        routerLink="/home"
+        fragment="galeria"
+        class="py-2 px-3 rounded-md hover:bg-white/10 hover:text-[#FFB032] font-serif transition"
+      >
+        GALERIA
+      </a>
+
+      <a
+        (click)="
+          menuOpen = false
+        "
+        routerLink="/home"
+        fragment="contacto"
+        class="py-2 px-3 rounded-md hover:bg-white/10 hover:text-[#FFB032] font-serif transition"
+      >
+        CONTACTO
+      </a>
+    </div>
+  }
+</nav>
